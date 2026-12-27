@@ -1,0 +1,8 @@
+[
+  {"name":"greeting","examples":["hello","hi there","good morning","hey","hello support","good afternoon"],"response":"Hello! I can help with orders, returns, shipping, and product questions."},
+  {"name":"order_status","examples":["where is my order","track my package","check order status","has my order shipped","when will my order arrive","help me track an order"],"response":"To check your order status, open Orders in your account and select the order."},
+  {"name":"returns","examples":["how do I return an item","I want a refund","what is the return policy","can I send this back","start a return","how do refunds work"],"response":"Open your order history and select Return item to see the available return options."},
+  {"name":"shipping","examples":["how much is shipping","do you offer delivery","what are the shipping options","how long does delivery take","is shipping free","tell me about delivery times"],"response":"Shipping options and estimated delivery dates are shown at checkout."},
+  {"name":"product_info","examples":["tell me about this product","what sizes are available","is this item in stock","show product details","what colors do you have","check product availability"],"response":"The product page lists available sizes, colors, and stock information."},
+  {"name":"goodbye","examples":["goodbye","bye for now","thanks goodbye","see you later","that is all thanks","have a nice day"],"response":"Thanks for stopping by. Have a great day!"}
+]
